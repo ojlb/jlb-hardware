@@ -16,6 +16,10 @@ Nothing here is taken from disassembled or decompiled firmware code: no register
 no memory layouts, no vendor datasheet content, no internal symbol names. It is a
 catalogue of *which part is in which product*, not how the firmware works.
 
+**More detail:** [`chips.md`](chips.md) — per-chip specs (core, memory, Bluetooth) from
+public vendor briefs. [`firmware.md`](firmware.md) — update-image sizes as a flash-size
+lower bound, plus versions/regions seen.
+
 ## How to read the confidence column
 
 | Mark | Meaning |
