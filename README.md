@@ -17,8 +17,9 @@ no memory layouts, no vendor datasheet content, no internal symbol names. It is 
 catalogue of *which part is in which product*, not how the firmware works.
 
 **More detail:** [`chips.md`](chips.md) — per-chip specs (core, memory, Bluetooth) from
-public vendor briefs. [`firmware.md`](firmware.md) — update-image sizes as a flash-size
-lower bound, plus versions/regions seen.
+public vendor briefs. [`cpu.md`](cpu.md) — CPU cores and instruction sets (JieLi's
+proprietary pi32v2; ARM on the Realtek parts). [`firmware.md`](firmware.md) — update-image
+sizes as a flash-size lower bound, plus versions/regions seen.
 
 ## How to read the confidence column
 
@@ -124,6 +125,18 @@ bluetoothctl info <MAC>     # Modalias vXXXX = Bluetooth-SIG company ID; vendor 
 
 `v05D6` in the Modalias is Zhuhai JieLi. FCC internal photos (search the product's FCC ID
 at a filing mirror) show the chip markings directly and touch nothing.
+
+## FCC
+
+JLab's FCC grantee is **PEAG, LLC dba JLab Audio** (grantee code `2AHYV`). Each product's
+own FCC ID is printed on the device or packaging and is searchable at the FCC database or a
+mirror such as fccid.io; the internal-photo exhibit usually shows the main chip's markings.
+
+| Product | FCC ID |
+|---|---|
+| JBuds Lux ANC | 2AHYV-JBLUX |
+
+(One confirmed entry; add rows as they're verified from a device label or an FCC filing.)
 
 ## Contributing
 
